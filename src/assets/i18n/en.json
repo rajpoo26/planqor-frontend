@@ -1,0 +1,262 @@
+{
+  "APP": {
+    "TAGLINE": "Plan. Track. Deliver."
+  },
+  "PWA": {
+    "INSTALL": "Install"
+  },
+  "LANGUAGE": {
+    "EN": "English",
+    "ES": "Spanish",
+    "FR": "French"
+  },
+  "THEME": {
+    "LIGHT": "Light",
+    "DARK": "Dark",
+    "CUSTOM": "Custom"
+  },
+  "NAV": {
+    "DASHBOARD": "Dashboard",
+    "ORGANIZATIONS": "Organizations",
+    "PROJECTS": "Projects",
+    "BACKLOG": "Backlog",
+    "ISSUES": "Issues",
+    "BOARD": "Board",
+    "SPRINTS": "Sprints",
+    "NOTIFICATIONS": "Notifications",
+    "ATTACHMENTS": "Attachments",
+    "ANALYTICS": "Analytics",
+    "SETTINGS": "Settings"
+  },
+  "HEADER": {
+    "SEARCH": "Search issues, projects, people…",
+    "CREATE": "Create",
+    "THEME": "Toggle theme",
+    "PROFILE": "Open profile menu",
+    "LOGOUT": "Log out"
+  },
+  "A11Y": {
+    "OPEN_MOBILE_NAV": "Open mobile navigation",
+    "TOGGLE_SIDEBAR": "Toggle sidebar",
+    "LANGUAGE_SWITCHER": "Language switcher",
+    "THEME_SETTINGS": "Theme settings",
+    "LANGUAGE_SETTINGS": "Language settings"
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "Log in to your account",
+      "EMAIL": "Email address",
+      "PASSWORD": "Password",
+      "SUBMIT": "Log in",
+      "FORGOT": "Can't access your account?",
+      "ERROR_INVALID": "Incorrect email or password."
+    },
+    "SIGNUP": {
+      "TITLE": "Sign Up",
+      "NAME": "Name",
+      "EMAIL": "Email",
+      "PASSWORD": "Password",
+      "ORGANIZATION_ID": "Organization ID",
+      "SUBMIT": "Create Account",
+      "SUCCESS": "Signup successful. Please login.",
+      "ERROR": "Signup failed"
+    }
+  },
+  "DASHBOARD": {
+    "TITLE": "Your work",
+    "DESCRIPTION": "Quick overview of what matters right now.",
+    "KPI": {
+      "PROJECTS": "Projects",
+      "OPEN_ISSUES": "Open issues",
+      "COMPLETED_ISSUES": "Done",
+      "ACTIVE_SPRINT": "Active sprint"
+    },
+    "RECENT_PROJECTS": "Recent projects",
+    "RECENT_ISSUES": "Assigned to me",
+    "NO_PROJECTS": "No projects yet.",
+    "NO_ISSUES": "Nothing assigned to you.",
+    "CHARTS": {
+      "STATUS_TITLE": "Issue breakdown",
+      "WORKLOAD_TITLE": "Workload by project",
+      "NO_DATA": "No data available."
+    }
+  },
+  "PROJECTS": {
+    "LIST": {
+      "TITLE": "Projects",
+      "SUBTITLE": "All projects in your organization.",
+      "CREATE": "Create project",
+      "ISSUE_COUNT": "Issues",
+      "LAST_UPDATED": "Updated",
+      "NO_DESCRIPTION": "No description."
+    },
+    "DETAIL": {
+      "TITLE": "Project Detail",
+      "BACK": "Projects",
+      "EDIT": "Edit",
+      "INFO": "Details",
+      "OWNER": "Owner",
+      "CREATED": "Created",
+      "ISSUES_TOTAL": "Total issues",
+      "MEMBERS": "Members",
+      "NO_MEMBERS": "No members yet.",
+      "TAB_ISSUES": "Issues",
+      "TAB_ACTIVITY": "Activity",
+      "NO_ISSUES": "No issues in this project.",
+      "NO_ACTIVITY": "No activity recorded yet."
+    }
+  },
+  "ISSUES": {
+    "LIST": {
+      "TITLE": "Issues",
+      "SUBTITLE": "All work items across projects."
+    },
+    "DETAIL": {
+      "TITLE": "Issue Detail",
+      "BACK": "Issues",
+      "EDIT": "Edit",
+      "DESCRIPTION": "Description",
+      "NO_DESCRIPTION": "No description provided.",
+      "DETAILS": "Details",
+      "TYPE": "Type",
+      "REPORTER": "Reporter",
+      "LABELS": "Labels",
+      "CREATED_AT": "Created",
+      "UNASSIGNED": "Unassigned",
+      "TAB_COMMENTS": "Comments",
+      "TAB_ATTACHMENTS": "Attachments",
+      "TAB_ACTIVITY": "Activity",
+      "ADD_COMMENT": "Write a comment…",
+      "SEND": "Send",
+      "NO_COMMENTS": "No comments yet.",
+      "NO_ATTACHMENTS": "No attachments.",
+      "NO_ACTIVITY": "No activity recorded."
+    },
+    "CREATE": {
+      "TITLE": "Create Issue",
+      "SUBMIT": "Create",
+      "FIELDS": {
+        "TITLE": "Title",
+        "DESCRIPTION": "Description"
+      }
+    },
+    "STATUS": {
+      "TODO": "To Do",
+      "IN_PROGRESS": "In Progress",
+      "IN_REVIEW": "In Review",
+      "DONE": "Done"
+    },
+    "FILTER": {
+      "STATUS": "Status",
+      "ASSIGNEE": "Assignee",
+      "PRIORITY": "Priority",
+      "LABEL": "Label",
+      "LABELS": "Labels",
+      "ACTIVE": "Active filters",
+      "RESET": "Reset filters",
+      "ALL": "All"
+    },
+    "TABLE": {
+      "KEY": "Key",
+      "TITLE": "Summary",
+      "STATUS": "Status",
+      "PRIORITY": "Priority",
+      "ASSIGNEE": "Assignee",
+      "UPDATED_AT": "Updated"
+    }
+  },
+  "BOARD": {
+    "TITLE": "Board",
+    "SUBTITLE": "Drag issues across columns."
+  },
+  "BACKLOG": {
+    "TITLE": "Backlog",
+    "SUBTITLE": "Plan and prioritize sprint-ready work.",
+    "BACKLOG_LIST": "Backlog list",
+    "SPRINT_SECTION": "Sprint section",
+    "SELECT_SPRINT": "Select sprint",
+    "NO_SPRINT": "No sprint selected",
+    "NO_SPRINT_ISSUES": "No issues in this sprint.",
+    "EPICS": "Epics",
+    "NO_EPIC": "No epic"
+  },
+  "SPRINTS": {
+    "TITLE": "Sprint Board",
+    "ACTIVE": "Sprint 1",
+    "DETAIL": {
+      "BACK": "Sprints",
+      "PLAN": "Plan Sprint",
+      "EDIT": "Edit",
+      "INFO": "Sprint Info",
+      "STATUS": "Status",
+      "START_DATE": "Start date",
+      "END_DATE": "End date",
+      "DURATION": "Duration",
+      "DAYS": "days",
+      "PROGRESS": "Progress",
+      "COMPLETED": "completed",
+      "ISSUES_IN_SPRINT": "Issues in Sprint",
+      "NO_ISSUES": "No issues assigned to this sprint."
+    },
+    "PLANNING": {
+      "TITLE": "Sprint Planning",
+      "BACK_TO_SPRINT": "Back to sprint",
+      "BACKLOG": "Backlog",
+      "SPRINT": "Sprint",
+      "BURNDOWN": "Burndown",
+      "TOTAL_ISSUES": "Total issues"
+    }
+  },
+  "ACTIVITY": {
+    "TITLE": "Activity Timeline"
+  },
+  "NOTIFICATIONS": {
+    "TITLE": "Notifications",
+    "MARK_READ": "Mark as read",
+    "READ": "Read",
+    "OPEN": "View",
+    "EMPTY": "You're all caught up."
+  },
+  "ANALYTICS": {
+    "TITLE": "Analytics"
+  },
+  "ORGANIZATIONS": {
+    "TITLE": "Organizations"
+  },
+  "ATTACHMENTS": {
+    "TITLE": "Attachments"
+  },
+  "SETTINGS": {
+    "TITLE": "Settings",
+    "DESCRIPTION": "Manage preferences for your workspace.",
+    "TABS": {
+      "PROFILE": "Profile",
+      "THEME": "Theme",
+      "LANGUAGE": "Language",
+      "NOTIFICATIONS": "Notifications"
+    },
+    "PROFILE": {
+      "TITLE": "Profile",
+      "NAME": "Name",
+      "EMAIL": "Email",
+      "ROLE": "Role"
+    },
+    "THEME": {
+      "TITLE": "Appearance",
+      "DESCRIPTION": "Choose your preferred theme.",
+      "PRIMARY": "Custom primary color",
+      "TOGGLE": "Toggle Dark/Light"
+    },
+    "LANGUAGE": {
+      "TITLE": "Language",
+      "DESCRIPTION": "Choose your preferred language."
+    },
+    "NOTIFICATIONS": {
+      "TITLE": "Notification preferences",
+      "DESCRIPTION": "Control how you receive notifications.",
+      "REALTIME": "In-app realtime notifications",
+      "EMAIL": "Email notifications",
+      "SOUND": "Sound alerts"
+    }
+  }
+}

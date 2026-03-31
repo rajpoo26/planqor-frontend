@@ -1,0 +1,261 @@
+{
+  "APP": {
+    "TAGLINE": "Planifica. Sigue. Entrega."
+  },
+  "PWA": {
+    "INSTALL": "Instalar"
+  },
+  "LANGUAGE": {
+    "EN": "Ingles",
+    "ES": "Espanol",
+    "FR": "Frances"
+  },
+  "THEME": {
+    "LIGHT": "Claro",
+    "DARK": "Oscuro",
+    "CUSTOM": "Personalizado"
+  },
+  "NAV": {
+    "DASHBOARD": "Panel",
+    "ORGANIZATIONS": "Organizaciones",
+    "PROJECTS": "Proyectos",
+    "BACKLOG": "Backlog",
+    "ISSUES": "Incidencias",
+    "BOARD": "Tablero",
+    "SPRINTS": "Sprints",
+    "NOTIFICATIONS": "Notificaciones",
+    "ATTACHMENTS": "Archivos",
+    "ANALYTICS": "Analitica",
+    "SETTINGS": "Configuracion"
+  },
+  "HEADER": {
+    "SEARCH": "Buscar incidencias, proyectos, personas…",
+    "CREATE": "Crear",
+    "THEME": "Cambiar tema",
+    "PROFILE": "Abrir perfil",
+    "LOGOUT": "Cerrar sesion"
+  },
+  "A11Y": {
+    "OPEN_MOBILE_NAV": "Abrir navegacion movil",
+    "TOGGLE_SIDEBAR": "Alternar barra lateral",
+    "LANGUAGE_SWITCHER": "Selector de idioma",
+    "THEME_SETTINGS": "Configuracion de tema",
+    "LANGUAGE_SETTINGS": "Configuracion de idioma"
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "Iniciar sesion",
+      "EMAIL": "Correo",
+      "PASSWORD": "Contrasena",
+      "SUBMIT": "Entrar",
+      "FORGOT": "Olvidaste tu contrasena?",
+      "ERROR_INVALID": "Credenciales invalidas"
+    },
+    "SIGNUP": {
+      "TITLE": "Crear cuenta",
+      "NAME": "Nombre",
+      "EMAIL": "Correo",
+      "PASSWORD": "Contrasena",
+      "ORGANIZATION_ID": "ID de organizacion",
+      "SUBMIT": "Crear cuenta",
+      "SUCCESS": "Registro correcto. Inicia sesion.",
+      "ERROR": "No se pudo completar el registro"
+    }
+  },
+  "DASHBOARD": {
+    "TITLE": "Panel",
+    "DESCRIPTION": "Vista general del progreso y actividad del equipo.",
+    "KPI": {
+      "PROJECTS": "Resumen de proyectos",
+      "OPEN_ISSUES": "Incidencias abiertas",
+      "COMPLETED_ISSUES": "Incidencias completadas",
+      "ACTIVE_SPRINT": "Sprint activo"
+    },
+    "RECENT_PROJECTS": "Proyectos recientes",
+    "RECENT_ISSUES": "Incidencias recientes",
+    "NO_PROJECTS": "No hay proyectos recientes.",
+    "NO_ISSUES": "No hay incidencias recientes.",
+    "CHARTS": {
+      "STATUS_TITLE": "Distribucion por estado",
+      "WORKLOAD_TITLE": "Carga por proyecto",
+      "NO_DATA": "No hay datos para graficas."
+    }
+  },
+  "PROJECTS": {
+    "LIST": {
+      "TITLE": "Proyectos",
+      "SUBTITLE": "Monitorea el estado de entrega de todos los proyectos.",
+      "CREATE": "Crear proyecto",
+      "ISSUE_COUNT": "Numero de incidencias",
+      "LAST_UPDATED": "Ultima actualizacion",
+      "NO_DESCRIPTION": "Sin descripcion."
+    },
+    "DETAIL": {
+      "TITLE": "Detalle del proyecto",
+      "BACK": "Proyectos",
+      "EDIT": "Editar",
+      "INFO": "Detalles",
+      "OWNER": "Propietario",
+      "CREATED": "Creado",
+      "ISSUES_TOTAL": "Total de incidencias",
+      "MEMBERS": "Miembros",
+      "NO_MEMBERS": "Sin miembros aun.",
+      "TAB_ISSUES": "Incidencias",
+      "TAB_ACTIVITY": "Actividad",
+      "NO_ISSUES": "Sin incidencias en este proyecto.",
+      "NO_ACTIVITY": "Sin actividad registrada."
+    }
+  },
+  "ISSUES": {
+    "LIST": {
+      "TITLE": "Lista de incidencias",
+      "SUBTITLE": "Prioriza y sigue el trabajo del equipo."
+    },
+    "DETAIL": {
+      "TITLE": "Detalle de incidencia",
+      "BACK": "Incidencias",
+      "EDIT": "Editar",
+      "DESCRIPTION": "Descripcion",
+      "NO_DESCRIPTION": "Sin descripcion.",
+      "DETAILS": "Detalles",
+      "TYPE": "Tipo",
+      "REPORTER": "Reportero",
+      "LABELS": "Etiquetas",
+      "CREATED_AT": "Creado",
+      "UNASSIGNED": "Sin asignar",
+      "TAB_COMMENTS": "Comentarios",
+      "TAB_ATTACHMENTS": "Adjuntos",
+      "TAB_ACTIVITY": "Actividad",
+      "ADD_COMMENT": "Escribe un comentario…",
+      "SEND": "Enviar",
+      "NO_COMMENTS": "Sin comentarios aun.",
+      "NO_ATTACHMENTS": "Sin adjuntos.",
+      "NO_ACTIVITY": "Sin actividad registrada."
+    },
+    "CREATE": {
+      "TITLE": "Crear incidencia",
+      "SUBMIT": "Crear",
+      "FIELDS": {
+        "TITLE": "Titulo",
+        "DESCRIPTION": "Descripcion"
+      }
+    },
+    "STATUS": {
+      "TODO": "Pendiente",
+      "IN_PROGRESS": "En progreso",
+      "IN_REVIEW": "En revision",
+      "DONE": "Hecho"
+    },
+    "FILTER": {
+      "STATUS": "Estado",
+      "ASSIGNEE": "Asignado a",
+      "PRIORITY": "Prioridad",
+      "LABEL": "Etiqueta",
+      "LABELS": "Etiquetas",
+      "ACTIVE": "Filtros activos",
+      "RESET": "Restablecer filtros",
+      "ALL": "Todos"
+    },
+    "TABLE": {
+      "TITLE": "Titulo",
+      "STATUS": "Estado",
+      "PRIORITY": "Prioridad",
+      "ASSIGNEE": "Asignado",
+      "UPDATED_AT": "Actualizado"
+    }
+  },
+  "BOARD": {
+    "TITLE": "Tablero Kanban",
+    "SUBTITLE": "Arrastra incidencias entre columnas."
+  },
+  "BACKLOG": {
+    "TITLE": "Backlog",
+    "SUBTITLE": "Planifica y prioriza trabajo para sprint.",
+    "BACKLOG_LIST": "Lista de backlog",
+    "SPRINT_SECTION": "Seccion de sprint",
+    "SELECT_SPRINT": "Seleccionar sprint",
+    "NO_SPRINT": "Sin sprint seleccionado",
+    "NO_SPRINT_ISSUES": "No hay incidencias en este sprint.",
+    "EPICS": "Epics",
+    "NO_EPIC": "Sin epic"
+  },
+  "SPRINTS": {
+    "TITLE": "Tablero de sprint",
+    "ACTIVE": "Sprint 1",
+    "DETAIL": {
+      "BACK": "Sprints",
+      "PLAN": "Planificar sprint",
+      "EDIT": "Editar",
+      "INFO": "Info del sprint",
+      "STATUS": "Estado",
+      "START_DATE": "Fecha de inicio",
+      "END_DATE": "Fecha de fin",
+      "DURATION": "Duracion",
+      "DAYS": "dias",
+      "PROGRESS": "Progreso",
+      "COMPLETED": "completadas",
+      "ISSUES_IN_SPRINT": "Incidencias en el sprint",
+      "NO_ISSUES": "Sin incidencias asignadas a este sprint."
+    },
+    "PLANNING": {
+      "TITLE": "Planificacion de sprint",
+      "BACK_TO_SPRINT": "Volver al sprint",
+      "BACKLOG": "Backlog",
+      "SPRINT": "Sprint",
+      "BURNDOWN": "Burndown",
+      "TOTAL_ISSUES": "Total de incidencias"
+    }
+  },
+  "ACTIVITY": {
+    "TITLE": "Linea de actividad"
+  },
+  "NOTIFICATIONS": {
+    "TITLE": "Notificaciones",
+    "MARK_READ": "Marcar leida",
+    "READ": "Leida",
+    "OPEN": "Abrir",
+    "EMPTY": "No hay notificaciones aun."
+  },
+  "ANALYTICS": {
+    "TITLE": "Analitica del proyecto"
+  },
+  "ORGANIZATIONS": {
+    "TITLE": "Organizaciones"
+  },
+  "ATTACHMENTS": {
+    "TITLE": "Archivos"
+  },
+  "SETTINGS": {
+    "TITLE": "Configuracion",
+    "DESCRIPTION": "Administra tema, idioma y preferencias de notificaciones.",
+    "TABS": {
+      "PROFILE": "Perfil",
+      "THEME": "Tema",
+      "LANGUAGE": "Idioma",
+      "NOTIFICATIONS": "Notificaciones"
+    },
+    "PROFILE": {
+      "TITLE": "Perfil",
+      "NAME": "Nombre",
+      "EMAIL": "Correo",
+      "ROLE": "Rol"
+    },
+    "THEME": {
+      "TITLE": "Configuracion de tema",
+      "DESCRIPTION": "Cambia entre temas claro, oscuro y personalizado.",
+      "PRIMARY": "Color primario personalizado",
+      "TOGGLE": "Alternar Claro/Oscuro"
+    },
+    "LANGUAGE": {
+      "TITLE": "Configuracion de idioma",
+      "DESCRIPTION": "Elige tu idioma preferido."
+    },
+    "NOTIFICATIONS": {
+      "TITLE": "Preferencias de notificaciones",
+      "DESCRIPTION": "Controla como recibes notificaciones.",
+      "REALTIME": "Notificaciones en tiempo real en la app",
+      "EMAIL": "Notificaciones por correo",
+      "SOUND": "Alertas de sonido"
+    }
+  }
+}

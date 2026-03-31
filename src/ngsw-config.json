@@ -1,0 +1,53 @@
+{
+  "$schema": "../node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "resources": {
+        "files": ["/index.html", "/*.css", "/*.js", "/manifest.json", "/manifest.webmanifest"]
+      }
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": ["/assets/**", "/*.(png|jpg|jpeg|svg|webp|woff2)"]
+      }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "dashboard-projects",
+      "urls": [
+        "/projects",
+        "/projects?**",
+        "http://localhost:3000/projects",
+        "http://localhost:3000/projects?**"
+      ],
+      "cacheConfig": {
+        "strategy": "performance",
+        "maxSize": 30,
+        "maxAge": "1d",
+        "timeout": "10s"
+      }
+    },
+    {
+      "name": "dashboard-issues",
+      "urls": [
+        "/issues",
+        "/issues?**",
+        "http://localhost:3000/issues",
+        "http://localhost:3000/issues?**"
+      ],
+      "cacheConfig": {
+        "strategy": "performance",
+        "maxSize": 60,
+        "maxAge": "1d",
+        "timeout": "10s"
+      }
+    }
+  ]
+}
